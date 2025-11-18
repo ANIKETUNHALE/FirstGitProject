@@ -1,0 +1,14 @@
+C:\Users\rohit\OneDrive\Desktop\myProject\bin\Debug\net10.0\myProject.exe
+C:\Users\rohit\OneDrive\Desktop\myProject\bin\Debug\net10.0\myProject.deps.json
+C:\Users\rohit\OneDrive\Desktop\myProject\bin\Debug\net10.0\myProject.runtimeconfig.json
+C:\Users\rohit\OneDrive\Desktop\myProject\bin\Debug\net10.0\myProject.dll
+C:\Users\rohit\OneDrive\Desktop\myProject\bin\Debug\net10.0\myProject.pdb
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.AssemblyInfoInputs.cache
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.AssemblyInfo.cs
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.csproj.CoreCompileInputs.cache
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.dll
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\refint\myProject.dll
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.pdb
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\myProject.genruntimeconfig.cache
+C:\Users\rohit\OneDrive\Desktop\myProject\obj\Debug\net10.0\ref\myProject.dll
